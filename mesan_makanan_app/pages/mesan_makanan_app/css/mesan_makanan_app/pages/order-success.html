@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Success | Mesan Makanan</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2e1f47);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .success-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+    animation: pop 0.6s ease-in-out;
+  }
+
+  @keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  h1 {
+    font-size: 24px;
+    margin: 10px 0;
+  }
+
+  p {
+    font-size: 16px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+    max-width: 320px;
+  }
+
+  .back-btn {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+
+  .back-btn:hover {
+    transform: scale(1.05);
+  }
+
+  footer {
+    position: absolute;
+    bottom: 10px;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+</style>
+</head>
+<body>
+  <div class="success-icon">✅</div>
+  <h1>Dalabkaagu waa la diiwaangeliyay!</h1>
+  <p>Waad ku mahadsan tahay dalabkaaga. Fadlan sug inta cuntadaadu diyaar noqoneyso.  
+  Qiimaha waa lagu bixin karaa marka la keeno — *Sh.So*</p>
+  
+  <button class="back-btn" onclick="goHome()">⬅️ Back to Home</button>
+
+  <footer>© 2025 Mesan Makanan</footer>
+
+  <script>
+    function goHome() {
+      window.location.href = "home.html";
+    }
+  </script>
+</body>
+</html>
